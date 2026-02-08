@@ -1,0 +1,462 @@
+.page {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+}
+
+.page h1 {
+  font-size: 1.75rem;
+  margin-bottom: 1rem;
+  color: #003087;
+}
+
+.page p {
+  font-size: 1.05rem;
+  color: #4c6272;
+  line-height: 1.6;
+}
+
+/* Postcode Entry Section */
+.postcode-section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 2rem;
+}
+
+.postcode-section h1 {
+  font-size: 1.5rem;
+  color: #003087;
+  margin-bottom: 0.25rem;
+}
+
+.postcode-section p {
+  color: #4c6272;
+  margin-bottom: 1.25rem;
+}
+
+.postcode-form {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.postcode-form input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  border: 2px solid #aeb7bd;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  text-transform: uppercase;
+}
+
+.postcode-form input:focus {
+  outline: none;
+  border-color: #005eb8;
+  box-shadow: 0 0 0 3px rgba(0, 94, 184, 0.25);
+}
+
+.postcode-form button {
+  padding: 0.75rem 1.5rem;
+  background-color: #005eb8;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.postcode-form button:hover {
+  background-color: #003087;
+}
+
+.postcode-error {
+  color: #d5281b;
+  margin-top: 0.75rem;
+  font-size: 0.95rem;
+}
+
+/* Health Report Section */
+.health-report {
+  margin-top: 1.5rem;
+}
+
+.health-report h2 {
+  font-size: 1.3rem;
+  color: #003087;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.map-placeholder {
+  width: 100%;
+  height: 250px;
+  background-color: #e8edee;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #768692;
+  margin-bottom: 1.25rem;
+  font-size: 0.95rem;
+}
+
+/* Info Cards (traffic light style) */
+.info-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.info-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  text-align: center;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  border-top: 4px solid #aeb7bd;
+}
+
+.info-card.good {
+  border-top-color: #007f3b;
+}
+
+.info-card.moderate {
+  border-top-color: #ffb81c;
+}
+
+.info-card.poor {
+  border-top-color: #d5281b;
+}
+
+.info-card .label {
+  font-size: 0.8rem;
+  color: #768692;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.25rem;
+}
+
+.info-card .value {
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #212529;
+}
+
+/* Action Buttons */
+.action-buttons {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.action-buttons .btn {
+  flex: 1;
+  min-width: 140px;
+  text-align: center;
+  padding: 0.85rem 1.25rem;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+/* Learn Page */
+.ai-section {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  margin-bottom: 1.5rem;
+}
+
+.ai-section h2 {
+  color: #003087;
+  margin-bottom: 0.5rem;
+  font-size: 1.3rem;
+}
+
+.ai-input-area textarea {
+  width: 100%;
+  min-height: 100px;
+  padding: 0.75rem 1rem;
+  border: 2px solid #aeb7bd;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-family: inherit;
+  resize: vertical;
+  margin-bottom: 0.75rem;
+}
+
+.ai-input-area textarea:focus {
+  outline: none;
+  border-color: #005eb8;
+  box-shadow: 0 0 0 3px rgba(0, 94, 184, 0.25);
+}
+
+.ai-buttons {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+}
+
+.ai-buttons .btn {
+  flex: 1;
+  text-align: center;
+  padding: 0.75rem;
+  font-weight: 600;
+  border-radius: 8px;
+}
+
+.ai-response {
+  background: #f0f4f5;
+  border-radius: 10px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+}
+
+.ai-response h3 {
+  color: #003087;
+  margin-bottom: 0.5rem;
+  font-size: 1.05rem;
+}
+
+.ai-response p,
+.ai-response li {
+  color: #212529;
+  font-size: 1rem;
+  line-height: 1.6;
+}
+
+.ai-disclaimer {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #d8dde0;
+}
+
+.ai-disclaimer span {
+  font-size: 0.85rem;
+  color: #768692;
+  padding: 0.4rem 0.75rem;
+  background: #f0f4f5;
+  border-radius: 6px;
+}
+
+.ai-disclaimer a {
+  font-size: 0.85rem;
+  padding: 0.4rem 0.75rem;
+  background: #005eb8;
+  color: #fff;
+  border-radius: 6px;
+  text-decoration: none;
+}
+
+.ai-disclaimer a:hover {
+  background: #003087;
+  text-decoration: none;
+}
+
+/* Services Page */
+.services-header {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+.services-header .label {
+  font-weight: 600;
+  color: #003087;
+}
+
+.services-header .postcode-value {
+  font-size: 1.1rem;
+  color: #212529;
+}
+
+.service-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1.25rem;
+  margin-bottom: 1rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  cursor: pointer;
+  transition: box-shadow 0.2s;
+}
+
+.service-card:hover {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+}
+
+.service-card h3 {
+  color: #003087;
+  margin-bottom: 0.5rem;
+  font-size: 1.1rem;
+}
+
+.service-card-info {
+  display: flex;
+  gap: 1.5rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.75rem;
+  font-size: 0.9rem;
+  color: #4c6272;
+}
+
+.service-card-info .status {
+  font-weight: 600;
+}
+
+.service-card-info .status.open {
+  color: #007f3b;
+}
+
+.service-card-info .status.closed {
+  color: #d5281b;
+}
+
+.service-actions {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.service-actions .btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  border-radius: 6px;
+}
+
+.btn-call {
+  background-color: #007f3b;
+  color: #fff;
+}
+
+.btn-directions {
+  background-color: #005eb8;
+  color: #fff;
+}
+
+.btn-website {
+  background-color: #768692;
+  color: #fff;
+}
+
+/* Outside Coverage Page */
+.coverage-notice {
+  background: #fff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.coverage-notice h1 {
+  margin-bottom: 1.25rem;
+}
+
+.coverage-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+  text-align: left;
+}
+
+.coverage-col {
+  background: #f0f4f5;
+  border-radius: 10px;
+  padding: 1.25rem;
+}
+
+.coverage-col h3 {
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.coverage-col.unavailable h3 {
+  color: #d5281b;
+}
+
+.coverage-col.available h3 {
+  color: #007f3b;
+}
+
+.coverage-col ul {
+  list-style: none;
+  padding: 0;
+}
+
+.coverage-col ul li {
+  padding: 0.25rem 0;
+  color: #4c6272;
+  font-size: 0.95rem;
+}
+
+.coverage-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  max-width: 320px;
+  margin: 0 auto;
+}
+
+.coverage-actions .btn {
+  text-align: center;
+  padding: 0.85rem;
+  font-weight: 600;
+  border-radius: 8px;
+  width: 100%;
+}
+
+/* Loading spinner */
+.loading {
+  text-align: center;
+  padding: 2rem;
+  color: #768692;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .info-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .postcode-form {
+    flex-direction: column;
+  }
+
+  .ai-buttons {
+    flex-direction: column;
+  }
+
+  .coverage-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .service-card-info {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .service-actions {
+    flex-direction: column;
+  }
+}
