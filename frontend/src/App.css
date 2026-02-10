@@ -81,16 +81,23 @@
   font-size: 0.95rem;
 }
 
-/* Health Report Section */
-.health-report {
-  margin-top: 1.5rem;
-}
-
-.health-report h2 {
+/* Results Page */
+.results-heading {
   font-size: 1.3rem;
   color: #003087;
-  margin-bottom: 1rem;
+  margin-bottom: 0.25rem;
   text-align: center;
+}
+
+.results-heading span {
+  font-weight: 700;
+}
+
+.results-subheading {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #768692;
+  margin-bottom: 1.25rem;
 }
 
 .map-placeholder {
@@ -147,6 +154,54 @@
   font-size: 1.1rem;
   font-weight: 700;
   color: #212529;
+  margin-bottom: 0.3rem;
+}
+
+.info-card .detail {
+  font-size: 0.75rem;
+  color: #768692;
+  line-height: 1.4;
+}
+
+/* Nearby GP Cards */
+.nearby-services {
+  margin-bottom: 1.5rem;
+}
+
+.nearby-services h3 {
+  font-size: 1.1rem;
+  color: #003087;
+  margin-bottom: 0.75rem;
+  text-align: center;
+}
+
+.nearby-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.75rem;
+}
+
+.nearby-card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 1rem;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  border-left: 4px solid #005eb8;
+}
+
+.nearby-name {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #003087;
+  margin-bottom: 0.35rem;
+  text-transform: capitalize;
+}
+
+.nearby-details {
+  display: flex;
+  gap: 0.75rem;
+  font-size: 0.8rem;
+  color: #4c6272;
 }
 
 /* Action Buttons */
@@ -448,6 +503,10 @@
   }
 
   .coverage-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .nearby-grid {
     grid-template-columns: 1fr;
   }
 

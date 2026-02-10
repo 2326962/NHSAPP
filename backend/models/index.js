@@ -17,8 +17,14 @@ const sequelize = new Sequelize(
 )
 
 const User = require('./User')(sequelize)
+const Deprivation = require('./Deprivation')(sequelize)
+const AirQuality = require('./AirQuality')(sequelize)
+const GPPractice = require('./GPPractice')(sequelize)
 
 module.exports = {
   sequelize,
   User,
+  Deprivation,
+  AirQuality,
+  GPPractice,
 }

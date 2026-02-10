@@ -5,6 +5,7 @@ import Learn from './pages/Learn'
 import Services from './pages/Services'
 import OutsideCoverage from './pages/OutsideCoverage'
 import About from './pages/About'
+import Results from './pages/Results'
 import './App.css'
 
 function App() {
@@ -15,6 +16,7 @@ function App() {
         <Route path="/learn" element={<Learn />} />
         <Route path="/services" element={<Services />} />
         <Route path="/outside-coverage" element={<OutsideCoverage />} />
+        <Route path="/results" element={<Results />} />
         <Route path="/about" element={<About />} />
       </Routes>
     </Layout>
